@@ -46,3 +46,6 @@
 
 # print(f"A soma de {num1} e {num2} é igual a {resultado_soma}") #Utilizar chaves para variáveis. O f antes de uma string permite colocar variáveis numa única frase/expressao sem precisar concatenar
 #Nao e possivel somar string com numero
+
+
+# Para comentar Ctrl + ~

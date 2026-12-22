@@ -58,32 +58,32 @@
 
 
 
-class Data:
-    def __init__(self, nome, idade, sexo):
-        self.nome = nome
-        self.idade = idade
-        self.sexo = sexo
-    def cumprimento(self):
-         print(f"Olá, {self.nome}! Voce tem {self.idade} anos e seu sexo é {self.sexo}.")
+# class Data:
+#     def __init__(self, nome, idade, sexo):
+#         self.nome = nome
+#         self.idade = idade
+#         self.sexo = sexo
+#     def cumprimento(self):
+#          print(f"Olá, {self.nome}! Voce tem {self.idade} anos e seu sexo é {self.sexo}.")
 
-print("Preencha os dados requisitados do formulário.")
-while True:
-    try:
-        nome = input("Qual é o seu primeiro nome? ")
-        if len(nome) > 20 or len(nome) < 3 or nome == "": raise Exception
+# print("Preencha os dados requisitados do formulário.")
+# while True:
+#     try:
+#         nome = input("Qual é o seu primeiro nome? ")
+#         if len(nome) > 20 or len(nome) < 3 or nome == "": raise Exception
 
-        print("Caracteres nao sao suportados. Digite apenas numeros:")
-        idade = int(input("Qual é a sua idade? "))
-        if idade < 0 or idade <= 5 or idade > 105: raise Exception
+#         print("Caracteres nao sao suportados. Digite apenas numeros:")
+#         idade = int(input("Qual é a sua idade? "))
+#         if idade < 0 or idade <= 5 or idade > 105: raise Exception
 
-        sexo = input("Qual é o seu sexo? ").lower()
-        if sexo not in ("feminino", "masculino"): raise Exception
+#         sexo = input("Qual é o seu sexo? ").lower()
+#         if sexo not in ("feminino", "masculino"): raise Exception
         
-        dados = Data(nome, idade, sexo)
-        dados.cumprimento()
-        break
-    except ValueError, Exception:
-        print("Preencha o formulario corretamente.")
+#         dados = Data(nome, idade, sexo)
+#         dados.cumprimento()
+#         break
+#     except ValueError, Exception:
+#         print("Preencha o formulario corretamente.")
 
 
 # class Pessoa: #Classe
@@ -96,3 +96,18 @@ while True:
 
 # dados= Pessoa("Silvio Santos", 103) #dados é OBJETO / INSTÂNCIA
 # dados.apresentar()
+
+
+tipos_de_dados = input("Escreva um número ou uma frase: ")
+
+try:
+    tipos_de_dados = int(tipos_de_dados)
+    print(type(tipos_de_dados))
+
+except ValueError:
+    try:
+        tipos_de_dados = float(tipos_de_dados)
+        print(type(tipos_de_dados))
+
+    except ValueError:
+        print(type(tipos_de_dados))
